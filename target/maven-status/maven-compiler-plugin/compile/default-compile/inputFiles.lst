@@ -1,0 +1,10 @@
+E:\Desktop\Trae_Project\java_learn\DDDdemo\src\main\java\com\example\ddddemo\application\OrderApplicationService.java
+E:\Desktop\Trae_Project\java_learn\DDDdemo\src\main\java\com\example\ddddemo\domain\model\OrderItem.java
+E:\Desktop\Trae_Project\java_learn\DDDdemo\src\main\java\com\example\ddddemo\interfaces\CreateOrderRequest.java
+E:\Desktop\Trae_Project\java_learn\DDDdemo\src\main\java\com\example\ddddemo\domain\model\OrderStatus.java
+E:\Desktop\Trae_Project\java_learn\DDDdemo\src\main\java\com\example\ddddemo\infrastructure\persistence\SpringDataJpaOrderRepository.java
+E:\Desktop\Trae_Project\java_learn\DDDdemo\src\main\java\com\example\ddddemo\domain\model\Order.java
+E:\Desktop\Trae_Project\java_learn\DDDdemo\src\main\java\com\example\ddddemo\infrastructure\persistence\OrderRepositoryImpl.java
+E:\Desktop\Trae_Project\java_learn\DDDdemo\src\main\java\com\example\ddddemo\domain\repository\OrderRepository.java
+E:\Desktop\Trae_Project\java_learn\DDDdemo\src\main\java\com\example\ddddemo\interfaces\OrderController.java
+E:\Desktop\Trae_Project\java_learn\DDDdemo\src\main\java\com\example\ddddemo\DddDemoApplication.java

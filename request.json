@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "productId": "P001",
+      "productName": "MacBook Pro",
+      "price": 19999.00,
+      "quantity": 1
+    },
+    {
+      "productId": "P002",
+      "productName": "iPhone 15",
+      "price": 6999.00,
+      "quantity": 2
+    }
+  ]
+}
